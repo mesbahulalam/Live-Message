@@ -1,0 +1,6 @@
+{
+  "name": "Live Message",
+  "description": "Instant half-screen animated drawing pad with glow, sparkle, and effect brushes that exports looping GIFs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

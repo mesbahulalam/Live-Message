@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Live Message</string>
+    <string name="canvas_placeholder_prompt">Draw or write message here</string>
+    <string name="action_done">Done</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_play">Play preview</string>
+    <string name="action_stop">Stop preview</string>
+    <string name="action_background">Background</string>
+    <string name="action_pick_photo">Photo</string>
+    <string name="action_brush_style">Brush style</string>
+    <string name="action_brush_size">Brush thickness</string>
+    <string name="action_brush_color">Brush color</string>
+    <string name="action_settings">Export settings</string>
+    <string name="brush_ink">Ink</string>
+    <string name="brush_glow">Glow</string>
+    <string name="brush_sparkle">Sparkle</string>
+    <string name="brush_hearts">Hearts</string>
+    <string name="brush_snow">Starlight</string>
+    <string name="brush_prism">Prism</string>
+    <string name="settings_speed_label">Playback Speed</string>
+    <string name="settings_speed_slow">Slow</string>
+    <string name="settings_speed_normal">Normal</string>
+    <string name="settings_speed_fast">Fast</string>
+    <string name="settings_export_action_label">On Done</string>
+    <string name="settings_export_share_and_save">Share &amp; Save</string>
+    <string name="settings_export_save_only">Save to Gallery</string>
+    <string name="settings_export_share_only">Share Sheet</string>
+    <string name="export_rendering_gif">Rendering animated GIF…</string>
+    <string name="export_saved_to_gallery">Saved GIF to Gallery</string>
+    <string name="export_share_chooser_title">Share Live Message</string>
+    <string name="export_error_generic">Could not export animated GIF</string>
+    <string name="status_previewing">Playing animated preview…</string>
+    <string name="status_recording_limit">Max stroke length reached</string>
+</resources>
